@@ -36,8 +36,3 @@ Base de datos relacional de 10 tablas normalizada hasta tercera forma normal, co
 Modelo probabilístico del rendimiento diario del IPC con tres estados de mercado, simulación Monte Carlo y un generador de números pseudoaleatorios implementado desde cero y validado con pruebas chi-cuadrada y Kolmogorov-Smirnov. El análisis muestra que el estado de un día aporta poca información sobre el siguiente, y el proyecto discute con honestidad las limitaciones de la validación.
 **Tecnologías:** Python, NumPy, SciPy, Matplotlib, yfinance.
 **Repositorio:** [IPC_Portafolio](https://github.com/AdairChavezServin/IPC_Portafolio)
-
-
-## Contacto
-
-- Correo: adairser13@gmail.com
